@@ -1,0 +1,238 @@
+:root {
+
+  /* ========= BRAND COLORS ========= */
+
+  --color-primary: #B3362B;
+  --color-primary-hover: #C64637;
+  --color-primary-light: #DA6D4A;
+  --color-primary-dark: #6B271D;
+
+  /* ========= BACKGROUNDS ========= */
+
+  --bg-primary: #0B0B0B;
+  --bg-secondary: #141313;
+  --bg-tertiary: #171414;
+  --bg-card: #221919;
+  --bg-card-light: #2A1D1C;
+
+  /* ========= SURFACES ========= */
+
+  --surface-1: #141313;
+  --surface-2: #171414;
+  --surface-3: #221919;
+  --surface-4: #2A1D1C;
+  --surface-5: #3B2927;
+  --surface-6: #5A4540;
+
+  /* ========= ACCENT COLORS ========= */
+
+  --accent-red: #B3362B;
+  --accent-orange: #DA6D4A;
+  --accent-dark-red: #6B271D;
+
+  /* ========= JAPANESE SUNSET COLORS ========= */
+
+  --sun-cream: #F6EADB;
+  --sun-beige: #F4D3B4;
+  --sun-soft: #C8A38F;
+
+  /* ========= TEXT ========= */
+
+  --text-primary: #FFFFFF;
+  --text-secondary: #D8C7BE;
+  --text-muted: #8F7369;
+  --text-accent: #DA6D4A;
+  --text-disabled: #5A4540;
+
+  /* ========= BORDER ========= */
+
+  --border-primary: #3B2927;
+  --border-accent: #DA6D4A;
+  --border-dark: #6B271D;
+
+  /* ========= ICONS ========= */
+
+  --icon-primary: #DA6D4A;
+  --icon-secondary: #FFFFFF;
+  --icon-muted: #8F7369;
+
+  /* ========= STATUS ========= */
+
+  --success: #2ECC71;
+  --warning: #F39C12;
+  --error: #E74C3C;
+  --info: #3498DB;
+
+  /* ========= SHADOWS ========= */
+
+  --shadow-sm: rgba(0,0,0,.15);
+  --shadow-md: rgba(0,0,0,.30);
+  --shadow-lg: rgba(0,0,0,.45);
+
+  /* ========= GLOWS ========= */
+
+  --glow-primary: rgba(218,109,74,.25);
+  --glow-strong: rgba(179,54,43,.45);
+  --glow-soft: rgba(218,109,74,.15);
+
+  /* ============================================
+     GRADIENTS
+     ============================================ */
+
+  /* Main CTA Button */
+  --gradient-primary:
+      linear-gradient(
+      90deg,
+      #B3362B 0%,
+      #DA6D4A 100%
+      );
+
+  /* Hero Background */
+  --gradient-hero:
+      linear-gradient(
+      180deg,
+      #F6EADB 0%,
+      #F4D3B4 45%,
+      #DA6D4A 100%
+      );
+
+  /* App Background */
+  --gradient-background:
+      linear-gradient(
+      180deg,
+      #221919 0%,
+      #141313 45%,
+      #0B0B0B 100%
+      );
+
+  /* Cards */
+  --gradient-card:
+      linear-gradient(
+      180deg,
+      #2A1D1C 0%,
+      #171414 100%
+      );
+
+  /* Active Navigation */
+  --gradient-nav:
+      linear-gradient(
+      180deg,
+      #DA6D4A 0%,
+      #B3362B 100%
+      );
+
+  /* Borders */
+  --gradient-border:
+      linear-gradient(
+      180deg,
+      #DA6D4A,
+      #6B271D
+      );
+
+  /* Image Overlay */
+  --gradient-overlay:
+      linear-gradient(
+      180deg,
+      rgba(0,0,0,0) 0%,
+      rgba(20,19,19,.45) 55%,
+      #141313 100%
+      );
+
+  /* Radial Glow */
+  --gradient-glow:
+      radial-gradient(
+      circle,
+      #DA6D4A 0%,
+      #B3362B 60%,
+      transparent 100%
+      );
+
+  /* Decorative Red Glow */
+  --gradient-fire:
+      radial-gradient(
+      circle at center,
+      rgba(218,109,74,.45) 0%,
+      rgba(179,54,43,.20) 45%,
+      transparent 80%
+      );
+
+  /* ========= BORDER RADIUS ========= */
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-full: 9999px;
+
+  /* ============================================
+     PRIMARY FONT FAMILIES
+     ============================================ */
+
+  --font-primary: 'Oxanium', sans-serif;
+  --font-secondary: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* ============================================
+     DISPLAY / HERO FONTS
+     ============================================ */
+
+  --font-display: 'Oxanium', sans-serif;
+  --font-hero: 'Oxanium', sans-serif;
+  --font-logo: 'Oxanium', sans-serif;
+
+  /* ============================================
+     UI FONTS
+     ============================================ */
+
+  --font-navigation: 'Rajdhani', sans-serif;
+  --font-button: 'Rajdhani', sans-serif;
+  --font-card-title: 'Oxanium', sans-serif;
+  --font-card-body: 'Outfit', sans-serif;
+
+  /* ============================================
+     ALTERNATIVE STYLES
+     ============================================ */
+
+  --font-cyberpunk: 'Orbitron', sans-serif;
+  --font-gaming: 'Audiowide', cursive;
+  --font-tech: 'Michroma', sans-serif;
+  --font-futuristic: 'Exo 2', sans-serif;
+  --font-anime: 'Chakra Petch', sans-serif;
+  --font-poster: 'Teko', sans-serif;
+  --font-bold: 'Russo One', sans-serif;
+  --font-japanese: 'Zen Kaku Gothic New', sans-serif;
+
+  /* ============================================
+     FONT WEIGHTS
+     ============================================ */
+
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* ============================================
+     FONT SIZES
+     ============================================ */
+
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-md: 1rem;         /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.25rem;      /* 20px */
+
+  --heading-h6: 1.25rem;
+  --heading-h5: 1.5rem;
+  --heading-h4: 2rem;
+  --heading-h3: 2.5rem;
+  --heading-h2: 3.25rem;
+  --heading-h1: 4.5rem;
+
+  --hero-title: 5rem;
+  --logo-size: 2rem;
+  --section-title: 3rem;
+}
